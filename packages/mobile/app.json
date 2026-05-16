@@ -1,0 +1,51 @@
+{
+  "expo": {
+    "icon": "./assets/icon.png",
+    "android": {
+      "package": "com.penny_a7x2.runable",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0F1410"
+      },
+      "edgeToEdgeEnabled": true,
+      "statusBar": {
+        "backgroundColor": "#0F1410",
+        "style": "light"
+      }
+    },
+    "extra": {
+      "apiUrl": "https://ypzfyathjmragmry7fcp3-preview-4300.runable.site"
+    },
+    "ios": {
+      "bundleIdentifier": "com.penny_a7x2.runable",
+      "supportsTablet": false
+    },
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0F1410"
+    },
+    "name": "Penny",
+    "slug": "penny-finance",
+    "version": "1.0.0",
+    "scheme": "penny",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#0F1410",
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 200
+        }
+      ]
+    ]
+  }
+}
